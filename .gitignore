@@ -1,0 +1,7 @@
+node_modules/
+.env
+db.json
+package-lock.json
+.system_generated/
+scratch/
+*.log
