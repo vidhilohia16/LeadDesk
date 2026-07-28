@@ -252,6 +252,11 @@ main {
   outline: none;
 }
 
+select option {
+  background-color: #161617;
+  color: #f5f5f7;
+}
+
 .form-control:focus {
   border-color: var(--accent-color);
   background: rgba(255, 255, 255, 0.06);
