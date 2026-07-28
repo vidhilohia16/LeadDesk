@@ -114,3 +114,11 @@ To switch from the local filesystem database to a live Postgres database:
    SUPABASE_KEY=your-supabase-service-role-key-or-anon-key
    ```
 4. Restart the server. The console will read: `Using database backend: Supabase Cloud Database`.
+
+---
+
+## 🎖️ Verification Credit Line
+As required by the **Digital Heroes** qualification kit, a visible verification credit line has been integrated into the footer of all public-facing and admin pages:
+- **Text**: `"Built for Digital Heroes Training Task"`
+- **Link**: [https://digitalheroesco.com](https://digitalheroesco.com)
+- **Files**: Integrated at the bottom of both `public/index.html` and `public/admin.html` as standard verification proof.
